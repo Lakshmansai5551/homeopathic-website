@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Dr. Harmony Homeopathic Wellness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <img src="images/logo.png" alt="Dr. Harmony Logo" class="logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="slider-container">
+                <div class="slider">
+                    <img src="images/hero1.jpg" alt="Clinic Overview" class="slide active">
+                    <img src="images/hero2.jpg" alt="Healing Spaces" class="slide">
+                    <img src="images/hero3.jpg" alt="Patient Care" class="slide">
+                    <div class="slider-overlay active">
+                        <h1>Explore Our Healing Spaces</h1>
+                        <p>A glimpse into the serene and nurturing environment of our clinics.</p>
+                        <button class="book-btn" onclick="window.location.href='contact.html'">Book a Visit</button>
+                    </div>
+                    <div class="slider-overlay">
+                        <h1>Our Wellness Centers</h1>
+                        <p>Discover the calming spaces designed for your healing journey.</p>
+                        <button class="book-btn" onclick="window.location.href='contact.html'">Learn More</button>
+                    </div>
+                    <div class="slider-overlay">
+                        <h1>Compassionate Care</h1>
+                        <p>Experience the warmth and expertise of our dedicated team.</p>
+                        <button class="book-btn" onclick="window.location.href='contact.html'">Get Started</button>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <span class="slider-dot active" data-slide="0"></span>
+                    <span class="slider-dot" data-slide="1"></span>
+                    <span class="slider-dot" data-slide="2"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="intro">
+            <div class="gallery">
+                <h3><i class="fas fa-camera"></i> Our Gallery</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/clinic1.jpg" alt="Main Clinic Lobby">
+                        <p>Main Clinic Lobby - Wellness City</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/clinic2.jpg" alt="Consultation Room">
+                        <p>Consultation Room - Greenfield</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/clinic3.jpg" alt="Remedy Preparation Area">
+                        <p>Remedy Preparation Area - Lakeview</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/clinic4.jpeg" alt="Healing Garden">
+                        <p>Healing Garden - Riverside</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/clinic5.jpeg" alt="Patient Waiting Area">
+                        <p>Patient Waiting Area - Hilltop</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/clinic6.jpeg" alt="Therapy Room">
+                        <p>Therapy Room - Wellness City</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="newsletter fullwidth-section">
+                <h3><i class="fas fa-envelope"></i> Stay Connected</h3>
+                <p>Join our newsletter for wellness tips, homeopathy insights, and exclusive offers.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" aria-label="Email for newsletter">
+                    <button class="book-btn">Subscribe</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content split-footer">
+            <div class="footer-branches">
+                <div class="footer-block">
+                    <i class="fas fa-building"></i>
+                    <span><strong>Our Healing Centers</strong></span>
+                </div>
+                <ul class="branch-list">
+                    <li><i class="fas fa-map-marker-alt"></i> Wellness City (Main Branch)</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Greenfield Harmony Clinic</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Lakeview Wellness Hub</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Riverside Natural Care</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Hilltop Holistic Center</li>
+                </ul>
+            </div>
+            <div class="footer-info-social">
+                <div class="footer-info">
+                    <div class="footer-block">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Harmony Lane, Wellness City, WC 12345</span>
+                    </div>
+                    <div class="footer-block">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 234 567 8901</span>
+                    </div>
+                    <div class="footer-block">
+                        <i class="fas fa-envelope"></i>
+                        <span>care@drharmony.com</span>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-btn" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-btn" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer-social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copy">&copy; 2025 Dr. Harmony Homeopathic Wellness. All rights reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

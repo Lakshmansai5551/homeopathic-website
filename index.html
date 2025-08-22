@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Harmony - Homeopathic Wellness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <img src="images/logo.png" alt="Dr. Harmony Logo" class="logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="slider-container">
+                <div class="slider">
+                    <img src="images/hero1.jpg" alt="Healing Environment" class="slide active">
+                    <img src="images/hero2.jpg" alt="Natural Remedies" class="slide">
+                    <img src="images/hero3.jpg" alt="Holistic Care" class="slide">
+                    <div class="slider-overlay active">
+                        <h1>Welcome to Dr. Harmony's Homeopathic Wellness</h1>
+                        <p>Experience natural, holistic healing tailored to your unique needs for a healthier, balanced life.</p>
+                        <button class="book-btn" onclick="window.location.href='contact.html'">Book Your Consultation</button>
+                    </div>
+                    <div class="slider-overlay">
+                        <h1>Discover the Power of Homeopathy</h1>
+                        <p>Gentle, safe, and effective remedies to support your body's natural healing process.</p>
+                        <button class="book-btn" onclick="window.location.href='contact.html'">Learn More</button>
+                    </div>
+                    <div class="slider-overlay">
+                        <h1>Personalized Care for All Ages</h1>
+                        <p>From infants to seniors, our treatments promote wellness with compassion and expertise.</p>
+                        <button class="book-btn" onclick="window.location.href='contact.html'">Schedule Now</button>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <span class="slider-dot active" data-slide="0"></span>
+                    <span class="slider-dot" data-slide="1"></span>
+                    <span class="slider-dot" data-slide="2"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat">
+                <span class="stat-icon" aria-label="Branches">
+                    <i class="fas fa-code-branch"></i>
+                </span>
+                <div class="stat-number" id="branches-count">0</div>
+                <div class="stat-label">Healing Centers</div>
+            </div>
+            <div class="stat">
+                <span class="stat-icon" aria-label="Experience">
+                    <i class="fas fa-award"></i>
+                </span>
+                <div class="stat-number" id="years-count">0</div>
+                <div class="stat-label">Years of Expertise</div>
+            </div>
+            <div class="stat">
+                <span class="stat-icon" aria-label="Doctors">
+                    <i class="fas fa-user-md"></i>
+                </span>
+                <div class="stat-number" id="doctors-count">0</div>
+                <div class="stat-label">Skilled Practitioners</div>
+            </div>
+            <div class="stat">
+                <span class="stat-icon" aria-label="Patients">
+                    <i class="fas fa-heartbeat"></i>
+                </span>
+                <div class="stat-number" id="patients-count">0</div>
+                <div class="stat-label">Lives Transformed</div>
+            </div>
+        </section>
+
+        <section class="intro">
+            <div class="what-homeopathy">
+                <h3><i class="fas fa-question-circle"></i> Understanding Homeopathy</h3>
+                <div class="what-flex">
+                    <img src="images/why_ho.jpg" alt="Homeopathic Healing">
+                    <div>
+                        <p>Homeopathy, founded by Dr. Samuel Hahnemann over two centuries ago, is a holistic healing system that harnesses the body’s innate ability to heal itself. Based on the principle of "like cures like," it uses highly diluted natural substances to stimulate healing responses, addressing the root causes of ailments.</p>
+                        <ul>
+                            <li><strong>Personalized Healing:</strong> Treatments are customized to your unique physical, emotional, and mental state.</li>
+                            <li><strong>Safe & Natural:</strong> Remedies are non-toxic, non-addictive, and free from side effects.</li>
+                            <li><strong>Holistic Approach:</strong> Focuses on overall well-being, balancing mind, body, and spirit.</li>
+                            <li><strong>Globally Trusted:</strong> Recognized by the World Health Organization and practiced in over 80 countries.</li>
+                            <li><strong>Evidence-Informed:</strong> Backed by centuries of clinical success and modern research.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="intro-flex">
+                <div class="intro-main">
+                    <h2><i class="fas fa-leaf"></i> Why Choose Dr. Harmony?</h2>
+                    <p>At Dr. Harmony’s Homeopathic Wellness, we blend time-tested homeopathic principles with compassionate care to empower your journey to health. Our clinic offers a nurturing environment where your well-being is our priority.</p>
+                    <ul>
+                        <li><strong>Tailored Treatments:</strong> Individualized plans designed to suit your lifestyle and needs.</li>
+                        <li><strong>Purely Natural:</strong> Remedies derived from plants, minerals, and natural sources.</li>
+                        <li><strong>Family-Friendly:</strong> Safe for everyone, from newborns to the elderly.</li>
+                        <li><strong>Immune Support:</strong> Strengthens your body’s natural defenses for long-term health.</li>
+                        <li><strong>Complementary Care:</strong> Seamlessly integrates with conventional medicine for holistic results.</li>
+                    </ul>
+                    <div class="intro-icons">
+                        <span><i class="fas fa-user-friends"></i> Tailored Care</span>
+                        <span><i class="fas fa-seedling"></i> Natural Solutions</span>
+                        <span><i class="fas fa-heart"></i> Gentle Healing</span>
+                        <span><i class="fas fa-shield-virus"></i> Immune Boost</span>
+                    </div>
+                </div>
+                <div class="intro-img">
+                    <img src="images/what_ho.jpg" alt="Homeopathic Remedies">
+                </div>
+            </div>
+
+            <div class="testimonials fullwidth-section">
+                <h3><i class="fas fa-star"></i> Patient Success Stories</h3>
+                <div class="testimonial-list">
+                    <div class="testimonial-item">
+                        <p>"Dr. Harmony’s personalized approach transformed my chronic fatigue. I feel energized and balanced!"</p>
+                        <span class="testimonial-author">– Sarah M., Wellness City</span>
+                    </div>
+                    <div class="testimonial-item">
+                        <p>"The gentle remedies helped my daughter’s allergies without any side effects. Highly recommend!"</p>
+                        <span class="testimonial-author">– Priya R., Greenfield</span>
+                    </div>
+                    <div class="testimonial-item">
+                        <p>"After years of migraines, I found relief through Dr. Harmony’s holistic care. Truly life-changing."</p>
+                        <span class="testimonial-author">– James T., Riverside</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-section fullwidth-section">
+                <h3><i class="fas fa-comments"></i> Frequently Asked Questions</h3>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <span class="faq-q" tabindex="0"><i class="fas fa-plus-circle"></i> Is homeopathy safe for children and pregnant women?</span>
+                        <span class="faq-a" style="display:none;">Absolutely, homeopathic remedies are gentle, non-toxic, and safe for all ages, including children and pregnant women, under professional guidance.</span>
+                    </div>
+                    <div class="faq-item">
+                        <span class="faq-q" tabindex="0"><i class="fas fa-plus-circle"></i> How quickly can I expect results?</span>
+                        <span class="faq-a" style="display:none;">Results vary depending on the condition and individual. Acute issues may improve within days, while chronic conditions may take weeks to months.</span>
+                    </div>
+                    <div class="faq-item">
+                        <span class="faq-q" tabindex="0"><i class="fas fa-plus-circle"></i> Can homeopathy complement conventional treatments?</span>
+                        <span class="faq-a" style="display:none;">Yes, homeopathy can work alongside conventional medicine to support overall health without interference.</span>
+                    </div>
+                    <div class="faq-item">
+                        <span class="faq-q" tabindex="0"><i class="fas fa-plus-circle"></i> Are homeopathic remedies scientifically proven?</span>
+                        <span class="faq-a" style="display:none;">Homeopathy has a long history of clinical success, with ongoing research supporting its efficacy for various conditions.</span>
+                    </div>
+                </div>
+            </div>
+
+            <section class="clinic-details wide-section">
+                <h3><i class="fas fa-info-circle"></i> Clinic Information</h3>
+                <div class="clinic-details-list">
+                    <div class="clinic-detail">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Opening Hours:</strong> 8:00 AM - 8:00 PM
+                        </div>
+                    </div>
+                    <div class="clinic-detail">
+                        <i class="fas fa-calendar-week"></i>
+                        <div>
+                            <strong>Working Days:</strong> Monday - Saturday (Closed on Sunday)
+                        </div>
+                    </div>
+                    <div class="clinic-detail">
+                        <i class="fas fa-user-check"></i>
+                        <div>
+                            <strong>Consultation Options:</strong> In-Person, Telemedicine, and Home Visits
+                        </div>
+                    </div>
+                    <div class="clinic-detail">
+                        <i class="fas fa-prescription-bottle-alt"></i>
+                        <div>
+                            <strong>Special Services:</strong> Custom Remedy Preparation
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="newsletter fullwidth-section">
+                <h3><i class="fas fa-envelope"></i> Stay Connected</h3>
+                <p>Join our newsletter for wellness tips, homeopathy insights, and exclusive offers.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" aria-label="Email for newsletter">
+                    <button class="book-btn">Subscribe</button>
+                </div>
+            </section>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content split-footer">
+            <div class="footer-branches">
+                <div class="footer-block">
+                    <i class="fas fa-building"></i>
+                    <span><strong>Our Healing Centers</strong></span>
+                </div>
+                <ul class="branch-list">
+                    <li><i class="fas fa-map-marker-alt"></i> Wellness City (Main Branch)</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Greenfield Harmony Clinic</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Lakeview Wellness Hub</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Riverside Natural Care</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Hilltop Holistic Center</li>
+                </ul>
+            </div>
+            <div class="footer-info-social">
+                <div class="footer-info">
+                    <div class="footer-block">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Harmony Lane, Wellness City, WC 12345</span>
+                    </div>
+                    <div class="footer-block">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 234 567 8901</span>
+                    </div>
+                    <div class="footer-block">
+                        <i class="fas fa-envelope"></i>
+                        <span>care@drharmony.com</span>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-btn" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-btn" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer-social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copy">&copy; 2025 Dr. Harmony Homeopathic Wellness. All rights reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

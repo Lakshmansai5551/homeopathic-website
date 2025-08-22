@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Dr. Harmony Homeopathic Wellness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <img src="images/logo.png" alt="Dr. Harmony Logo" class="logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="slider-container">
+                <div class="slider">
+                    <img src="images/hero1.jpg" alt="Contact Us" class="slide active">
+                    <img src="images/hero2.jpg" alt="Reach Out" class="slide">
+                    <img src="images/hero3.jpg" alt="Connect" class="slide">
+                    <div class="slider-overlay active">
+                        <h1>Contact Dr. Harmony</h1>
+                        <p>Reach out to start your journey to holistic wellness today.</p>
+                        <button class="book-btn" onclick="window.location.href='#contact-form'">Book Now</button>
+                    </div>
+                    <div class="slider-overlay">
+                        <h1>We’re Here to Help</h1>
+                        <p>Connect with our team for personalized care and support.</p>
+                        <button class="book-btn" onclick="window.location.href='#contact-form'">Get in Touch</button>
+                    </div>
+                    <div class="slider-overlay">
+                        <h1>Schedule Your Visit</h1>
+                        <p>Convenient in-person or telemedicine consultations available.</p>
+                        <button class="book-btn" onclick="window.location.href='#contact-form'">Schedule Now</button>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <span class="slider-dot active" data-slide="0"></span>
+                    <span class="slider-dot" data-slide="1"></span>
+                    <span class="slider-dot" data-slide="2"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="intro">
+            <div class="contact-form fullwidth-section">
+                <h3><i class="fas fa-envelope"></i> Get in Touch</h3>
+                <p>Fill out the form below to book a consultation or ask any questions. We’re here to guide you on your wellness journey.</p>
+                <div class="contact-form-container">
+                    <div class="form-inputs">
+                        <input type="text" placeholder="Your Name" aria-label="Name" required>
+                        <input type="email" placeholder="Your Email" aria-label="Email" required>
+                        <input type="tel" placeholder="Your Phone (Optional)" aria-label="Phone">
+                        <select aria-label="Consultation Type">
+                            <option value="">Select Consultation Type</option>
+                            <option value="in-person">In-Person</option>
+                            <option value="telemedicine">Telemedicine</option>
+                            <option value="home-visit">Home Visit</option>
+                        </select>
+                        <textarea placeholder="Your Message or Health Concern" aria-label="Message" required></textarea>
+                        <button class="book-btn">Submit</button>
+                    </div>
+                    <div class="form-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.95373631531676!3d-37.81621897975171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf0727e4b4b1c1f0!2s123%20Harmony%20Ln%2C%20Wellness%20City!5e0!3m2!1sen!2sus!4v1631234567890" width="100%" height="400" style="border:0; border-radius: 15px;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-details">
+                <h3><i class="fas fa-info-circle"></i> Contact Information</h3>
+                <div class="clinic-details-list">
+                    <div class="clinic-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Address:</strong> 123 Harmony Lane, Wellness City, WC 12345
+                        </div>
+                    </div>
+                    <div class="clinic-detail">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Phone:</strong> +1 234 567 8901
+                        </div>
+                    </div>
+                    <div class="clinic-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email:</strong> care@drharmony.com
+                        </div>
+                    </div>
+                    <div class="clinic-detail">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Hours:</strong> 8:00 AM - 8:00 PM, Monday - Saturday
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="newsletter fullwidth-section">
+                <h3><i class="fas fa-envelope"></i> Stay Connected</h3>
+                <p>Join our newsletter for wellness tips, homeopathy insights, and exclusive offers.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" aria-label="Email for newsletter">
+                    <button class="book-btn">Subscribe</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content split-footer">
+            <div class="footer-branches">
+                <div class="footer-block">
+                    <i class="fas fa-building"></i>
+                    <span><strong>Our Healing Centers</strong></span>
+                </div>
+                <ul class="branch-list">
+                    <li><i class="fas fa-map-marker-alt"></i> Wellness City (Main Branch)</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Greenfield Harmony Clinic</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Lakeview Wellness Hub</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Riverside Natural Care</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Hilltop Holistic Center</li>
+                </ul>
+            </div>
+            <div class="footer-info-social">
+                <div class="footer-info">
+                    <div class="footer-block">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Harmony Lane, Wellness City, WC 12345</span>
+                    </div>
+                    <div class="footer-block">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 234 567 8901</span>
+                    </div>
+                    <div class="footer-block">
+                        <i class="fas fa-envelope"></i>
+                        <span>care@drharmony.com</span>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-btn" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-btn" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer-social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copy">&copy; 2025 Dr. Harmony Homeopathic Wellness. All rights reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
